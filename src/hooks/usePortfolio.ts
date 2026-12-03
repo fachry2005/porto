@@ -64,6 +64,30 @@ export const localCertificatesData = [
     skills: 'Figma, UI Design, UX Design, Wireframing, Prototyping, Design Systems, User Research.',
     image_url: '/assets/myskill-figma-uiux.png',
   },
+  {
+    id: 'dicoding-javascript-cert',
+    title: 'Dicoding Indonesia – Basic JavaScript Programming (Belajar Dasar Pemrograman JavaScript)',
+    subtitle: 'Certificate of Competence • November 2026',
+    credential_id: 'QLZ9N3JQ9Z5D',
+    skills: 'JavaScript, Node.js, Object-Oriented Programming (OOP), Functional Programming, Asynchronous Programming, Data Structures, ECMAScript Module, Code Quality.',
+    image_url: '/assets/dicoding-javascript.jpg',
+  },
+  {
+    id: 'dicoding-prompt-engineering-cert',
+    title: 'Dicoding Indonesia – Prompt Engineering for Software Developers (Prompt Engineering untuk Software Developer)',
+    subtitle: 'Certificate of Competence • November 2026',
+    credential_id: 'KEXLM7NLRZG2',
+    skills: 'Prompt Engineering, Generative AI, Prompt Patterns, AI-Assisted Software Development, AI Ethics & Governance.',
+    image_url: '/assets/dicoding-prompt-engineering.jpg',
+  },
+  {
+    id: 'dicoding-mobile-app-cert',
+    title: 'Dicoding Indonesia – Fundamentals of Mobile App Development (Belajar Dasar Pengembangan Aplikasi Mobile)',
+    subtitle: 'Certificate of Competence • December 2026',
+    credential_id: 'N9ZO02M8YXG5',
+    skills: 'Mobile App Development, Mobile Ecosystem, Software Development Life Cycle (SDLC), Mobile Architecture, App Prototyping.',
+    image_url: '/assets/dicoding-mobile-app.jpg',
+  },
 ]
 
 export const localTechStacksData = [
