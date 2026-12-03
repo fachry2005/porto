@@ -57,14 +57,6 @@ export const localCertificatesData = [
     image_url: '/assets/dicoding-mobile-app.jpg',
   },
   {
-    id: 'myskill-lovable-ai-cert',
-    title: 'MySkill Short Class – Building Website with Lovable AI',
-    subtitle: 'Certificate of Course Completion • October 2026',
-    credential_id: '351513/AFI/LM/11/2026',
-    skills: 'Lovable AI, Artificial Intelligence, Web Development, Prompt Engineering, Rapid Prototyping, Front-End Design.',
-    image_url: '/assets/myskill-lovable-ai.png',
-  },
-  {
     id: 'freecodecamp-ml-python-cert',
     title: 'freeCodeCamp – Machine Learning with Python',
     subtitle: 'Developer Certification • October 2026',
@@ -79,6 +71,14 @@ export const localCertificatesData = [
     credential_id: 'fachryfariskailham-rwd',
     skills: 'HTML5, CSS3, Responsive Web Design, Flexbox, CSS Grid, Web Accessibility, Front-End Development.',
     image_url: '/assets/freecodecamp-rwd.jpg',
+  },
+  {
+    id: 'myskill-lovable-ai-cert',
+    title: 'MySkill Short Class – Building Website with Lovable AI',
+    subtitle: 'Certificate of Course Completion • October 2026',
+    credential_id: '351513/AFI/LM/11/2026',
+    skills: 'Lovable AI, Artificial Intelligence, Web Development, Prompt Engineering, Rapid Prototyping, Front-End Design.',
+    image_url: '/assets/myskill-lovable-ai.png',
   },
   {
     id: 'myskill-figma-uiux-cert',
